@@ -1,0 +1,45 @@
+{
+  "name": "stop-deadnaming-gwyneth-in-emails",
+  "version": "1.0.0",
+  "description": "Cloudflare Email Worker that rewrites a former name to a current one in incoming mail, then forwards the result to one or more mailboxes.",
+  "main": "src/index.js",
+  "type": "module",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js && node --test",
+    "deploy": "wrangler deploy",
+    "deploy:dry": "wrangler deploy --dry-run --outdir=.wrangler/dry"
+  },
+  "keywords": [
+    "cloudflare",
+    "email-worker",
+    "email-routing",
+    "mime",
+    "deadname",
+    "name-change",
+    "forwarding"
+  ],
+  "author": "GwynTel",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gwyntel/stop-deadnaming-gwyneth-in-emails.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@portable/base64": "^0.1.0",
+    "@portable/mime-headers": "^0.1.0",
+    "@portable/mime-stream": "^0.1.1",
+    "@portable/quoted-printable": "^0.1.0",
+    "parse5": "^8.1.1"
+  },
+  "devDependencies": {
+    "postal-mime": "^4.2.1",
+    "wrangler": "^4.172.1"
+  }
+}

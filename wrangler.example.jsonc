@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "name-rewriter",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-09",
+  "vars": {
+    "MAIL_FROM": "no-reply@example.com",
+    "VIA_LABEL": "via example.com",
+    "NAME_MAP": "[{\"from\":\"Alice\",\"to\":\"Bob\"}]",
+    "ROUTES": "{\"team@example.com\":[\"a@example.com\",\"b@example.com\"]}",
+    "DEFAULT_DESTINATIONS": "[\"owner@example.com\"]"
+  },
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "allowed_sender_addresses": ["no-reply@example.com"],
+      "allowed_destination_addresses": ["owner@example.com", "a@example.com", "b@example.com"]
+    }
+  ],
+  "observability": { "enabled": true }
+}
