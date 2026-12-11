@@ -59,6 +59,6 @@ Set the Cloudflare Email Routing rules to send mail to the worker, and ensure `D
 
 ## Why this repo and script are so bluntly named
 
-Because the problem this mitigates is also bluntly blunt. Trans people shouldn't have to manually fix people's data about ourselves, one uncomfortable email at a time. I'd rather this worker do the work.
+Because the problem this mitigates is also bluntly blunt. Trans people shouldn't have to manually fix people's data about ourselves, one uncomfortable email at a time. I'd rather this email worker quietly rewrite it so I can move on. 
 
 Thank you to Deepseek 4.1 Flash and Hermes Agent for turning a prompt into a successfully granted wish. Unlicense, do whatever you need it to do.
