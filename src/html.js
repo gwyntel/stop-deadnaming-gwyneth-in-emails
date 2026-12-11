@@ -26,7 +26,8 @@ export function rewriteHtml(html, replacer) {
   function walk(node, skipped = false) {
     const ignore = skipped || SKIPPED.has(node.tagName);
     if (node.nodeName === '#text' && !ignore && node.sourceCodeLocation) {
-      const result = replacer.replaceCore(node.value);
+      // 文中之鏈接與郵址亦守之：以 replacePlainText，勿僅 replaceCore。
+      const result = replacer.replacePlainText(node.value);
       if (result.count) {
         edits.push({
           start: node.sourceCodeLocation.startOffset,
