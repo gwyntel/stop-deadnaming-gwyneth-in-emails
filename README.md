@@ -7,7 +7,7 @@ with the current one in everything a human reads, and forwards the result on to 
 mailboxes.
 
 **Author:** GwynTel
-**License:** MIT
+**License:** Public domain (Unlicense)
 
 ## Why
 
@@ -158,4 +158,5 @@ delivery, partial-failure reporting, fail-open on rewrite errors, and fail-loud 
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Public domain — released under the [Unlicense](LICENSE). Do whatever you want
+with it; no warranty.
